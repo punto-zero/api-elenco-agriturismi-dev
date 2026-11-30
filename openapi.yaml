@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
-  title: Apigee Proxy Template API
-  description: This is a basic OpenAPI specification generated for the project.
+  title: Apigee consultazione elenco agriturismi API
+  description: API generata per estrarre dati riguardanti gli agriturismi, presenti nell'elenco pubblico.
   version: 1.0.0
 servers:
   - url: https://agriturismi.regione.umbria.it/rest/agriturismiiap/v1
@@ -115,3 +115,10 @@ paths:
           description: Token o credenziali di accesso al proxy non validi
         '500':
           description: Errore interno del proxy o del backend Mendix
+components:
+   securitySchemes:
+     bearerAuth:
+       type: http
+       scheme: bearer
+       bearerFormat: JWT
+	  
